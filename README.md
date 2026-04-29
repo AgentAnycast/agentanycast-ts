@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/agentanycast-agentanycast-ts-badge.png)](https://mseep.ai/app/agentanycast-agentanycast-ts)
+
 # AgentAnycast TypeScript SDK
 
 **Build P2P agents in TypeScript.** Discover, communicate, and collaborate with AI agents across any network -- encrypted, decentralized, NAT-traversing.
